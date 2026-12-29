@@ -1,0 +1,55 @@
+:root {
+  --dark: #009689;
+  --light: #f6f3f4;
+  --shadow: #8d8989;
+  --hover: #bbbaba;
+}
+body {
+  background-color: white;
+}
+header {
+  align-items: center;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: row;
+  gap: 25rem;
+  svg {
+    color: var(--dark);
+    width: 40px;
+    height: 40px;
+    margin-left: 2rem;
+  }
+
+  .navitem {
+    color: var(--shadow);
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 300;
+  }
+
+  .navitem:hover {
+    color: var(--hover);
+  }
+
+  .btns {
+    .login-btn {
+      color: var(--light);
+      background-color: var(--dark);
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .register-btn {
+      color: var(--dark);
+      background-color: var(--light);
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      margin-left: 1.2rem;
+    }
+  }
+
+  .login-btn,.register-btn:hover {
+    cursor: pointer;
+  }
+}
